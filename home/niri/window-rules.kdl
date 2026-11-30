@@ -20,6 +20,10 @@ window-rule {
 	match app-id="foot"
 	open-on-workspace "terminal"
 }
+window-rule {
+	match app-id="herdr-app"
+	open-on-workspace "herdr"
+}
 
 window-rule {
 	match app-id="clipse"

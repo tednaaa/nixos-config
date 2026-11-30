@@ -1,3 +1,4 @@
 workspace "browser" { open-on-output "HDMI-A-1"; }
 workspace "editor" { open-on-output "HDMI-A-1"; }
 workspace "terminal" { open-on-output "HDMI-A-1"; }
+workspace "herdr" { open-on-output "HDMI-A-1"; }

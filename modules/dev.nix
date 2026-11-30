@@ -7,7 +7,7 @@
     neovim
     # godot
 
-    herdr
+    herdr-desktop
     claude-code
     # opencode
     agent-browser
