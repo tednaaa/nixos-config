@@ -4,6 +4,7 @@
 - Body, compact, two layers; a fact appears once. No `#` lines — git strips them on amend and rebase.
   - Language follows the subject, labels included: an English subject → `Context:`, `Changes:`, `Notes:`; a Russian one → `Контекст:`, `Изменения:`, `Заметки:` and Russian text.
   - Layout: `Context:` inline; `Changes:` and `Notes:` each a label on its own line, a blank line, then `- ` bullets, one fact per bullet; a blank line between sections.
+  - Every line, the `Context:` one included, is at most 72 characters and never wraps. A fact that does not fit is shortened, not split over two lines.
   - `Context:` why, 1–2 lines in plain words.
   - `Changes:` what the user notices, in product language, without identifiers or file names; details that follow from the main change stay out; a refactor → what got simpler.
   - `Notes:` for the developer, only what the diff does not show: a trap, a non-obvious decision, a behavior change; never prop, file or call-site lists; omit when empty.
