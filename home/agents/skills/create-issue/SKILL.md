@@ -24,7 +24,8 @@ Never infer the tracker from the repo or its remote. The user names it.
 
 - imperative, no trailing period: `Add CSV export to reports`
 - the change, not the symptom
-- no ticket prefixes, tags or emoji
+- plain words a product manager understands: no code identifiers or jargon such as `token`, `cookie`, `endpoint`
+- no ticket prefixes, tags, emoji or area suffixes like `(backend)`: the area goes into a tag
 - given by the user → use verbatim
 
 ## Body
@@ -44,31 +45,33 @@ What is true when it is done.
 - constraint, decision or open question
 ```
 
-Two layers, both short and without filler. A rewrite comes out shorter than the version it replaces.
+Written for everyone who reads the tracker, product managers first: plain words, short, no filler. How to build it lives in the plan and the code, never in the issue. A rewrite comes out shorter than the version it replaces.
 
-### Top: Context and Goal
+### Context and Goal
 
-- for anyone, support and managers included: plain words, no identifiers
 - 1–2 sentences each; the reader knows why and what changes without reading further
-- the general problem, never the change in progress that prompted it, its fields or migrations
+- the general problem and its effect on users or the business, never the change in progress that prompted it, its fields or migrations
 
-### Bottom: Acceptance and Notes
+### Acceptance
 
-- for the developer: technical facts allowed, each in as few words as it takes
-- one fact per line, no connecting prose
-- `###` groups by owner — repo, host, service — instead of repeating it in every line
-- steps shared by all items go once above them; an item carries only what differs
-- one item per finding: what and where → what to do with it
-- a file by its name, not its full path
-- `## Acceptance` — 2–3 criteria, each checkable: a command, a query, a state; a list of findings gets one per finding
-- `## Notes` — 3–5 lines, only what the work goes wrong without: a trap, a dependency, a required secret; omit when empty
+- 2–3 criteria a product manager or QA checks without reading code: what a user sees, can or cannot do
+- a list of findings gets one plain criterion per finding
+- a technical term only when no plain one exists and the check depends on it, such as `HttpOnly`
+
+### Notes
+
+- as many lines as needed, each one short fact that fits on one screen line
+- only what the work or its release goes wrong without
+- a dependency on another issue, a release order, the source such as a review or an incident
+- a trap the developer would miss, in plain words
+- omit when empty
 
 ### Always cut
 
+- file names, paths, functions, fields, code snippets, per-repo or per-file lists
+- implementation steps and how-to
 - explanations of general knowledge
 - a fact repeated in another section
-- a file or a count quoted only as an example of the problem
-- the reason behind an obvious step, unless without it the step looks wrong
 - state snapshots, history of earlier approaches, rejected options, out-of-scope lists
 - commit hashes and commit lists: history gets rewritten
 
@@ -93,6 +96,8 @@ Every image in an issue or comment is 300px wide.
 ## Fields
 
 - labels, priority included — the project has a label set → pick from it yourself
+- the area — repo, frontend, backend — goes into the project's existing tag or label; never create a new one
+- a related issue → a tracker link (depends on, relates to), not only a mention in Notes
 - assignee, milestone — only when the user gives them
 - a field the tracker requires and the user did not give → ask
 
