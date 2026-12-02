@@ -23,6 +23,14 @@
 	"tui": "fullscreen",
 	"autoCompactEnabled": false,
 	"disableRemoteControl": true,
+	"enableArtifact": false,
+	"disableClaudeAiConnectors": true,
+	"syncClaudeAiSkills": false,
+
+	"attribution": {
+		"commit": "",
+		"pr": ""
+	},
 
 	"statusLine": {
 		"type": "command",

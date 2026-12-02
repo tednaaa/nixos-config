@@ -12,3 +12,5 @@
 - No lefthook config → still no checks; say once and suggest lefthook. Its setup: `pre-commit` only, with the linter, type-checker and tests related to staged files; no commit-message check.
 - husky or lint-staged → say once it should move to lefthook; migrate only when asked.
 - Creating an issue, ticket or task in a tracker → save a `project` memory: its ID or link and one line on what it is about. Details stay in the tracker; read them through its MCP or CLI when needed.
+- A correction of how you work → propose its line for the matching rule or skill in chat; I decline → save it as a `feedback` memory.
+- Before stating how a library, framework, CLI or agent tool (Claude Code, Codex, opencode) behaves — flags, config keys, defaults, limits — check Context7 or the tool's docs, even when the answer seems known.

@@ -1,4 +1,5 @@
 - Commit finished changes yourself, without asking. Never push — I push myself. NEVER use `--force`, `--force-with-lease` or any history-overwriting push.
+- Commit on the current branch, `main` included; a new branch only when I ask.
 - UI changes commit right away too; hold one only while I re-tune the same element after rejecting a version.
 - Subject: conventional commits, 30–40 characters. If the repo history names commits after tickets (`ABC-123 Add CSV export to reports`), the subject is the ticket ID plus its title verbatim. Never guess a ticket ID; ask.
 - Body, compact, two layers; a fact appears once. No `#` lines — git strips them on amend and rebase.
