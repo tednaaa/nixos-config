@@ -18,6 +18,7 @@
     tabiew
     yazi
     resvg
+    d2
 
     postgresql_18
     dbeaver-bin
