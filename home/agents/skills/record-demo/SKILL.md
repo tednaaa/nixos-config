@@ -40,9 +40,10 @@ No recording yet.
 - fix the failing steps
 - repro: confirm the bug shows; it does not → say so, record nothing, stop
 
-## Take folder
+## Take files
 
-- `demos/<YYYY-MM-DD>__<HH>_<MM>/` in the task workspace from the workspace rule; taken → `__2`, `__3`
+- `<stem>.mp4`, `<stem>` being `demos/<nn>_<scenario_slug>` in the task workspace from the workspace rule; `<nn>` counts up across the task's takes, so tracker attachments never share a name
+- repro side files share the stem: `<stem>.broken.png`, `<stem>.console.log`, `<stem>.network.log`
 
 ## Take
 
@@ -55,7 +56,7 @@ trap 'agent-browser record stop' ERR
 agent-browser close
 agent-browser open --init-script <skill dir>/caption.js <url>
 agent-browser set viewport 1440 900
-agent-browser record start <take>/video.mp4 --cursor
+agent-browser record start <stem>.mp4 --cursor
 agent-browser mouse move 720 450 --duration 300
 agent-browser eval "__caption('<action>')"
 agent-browser mouse move <cx> <cy> --duration 400
@@ -70,22 +71,21 @@ agent-browser record stop
 - text step: the pointer step on the field, then `type <field> "<text>"`; never `fill`
 - caption: the request's language, one short action; covers the element in use → `__caption('<action>', 'top')`
 - final state: `wait 1500` before `record stop`
-- the script fails → delete the take folder, fix in rehearsal, retake
+- the script fails → delete the take files, fix in rehearsal, retake under the same stem
 
 ## Demo
 
 - shortest path to the result, no side screens
-- `screenshot <take>/final.png` before `record stop`
 
 ## Repro
 
 - end on the broken state; caption names what is wrong
-- `screenshot <take>/broken.png` before `record stop`
-- `console > <take>/console.log`, then `errors >> <take>/console.log`
-- `network requests > <take>/network.log`
+- `screenshot <stem>.broken.png` before `record stop`
+- `console > <stem>.console.log`, then `errors >> <stem>.console.log`
+- `network requests > <stem>.network.log`
 
 ## Reply
 
-- the take folder path
+- the take file paths
 - repro: the errors and failed requests that explain the bug, one line each
 - `close` the session
