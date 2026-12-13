@@ -13,7 +13,8 @@
 	},
 
 	"env": {
-		"CLAUDE_CODE_EFFORT_LEVEL": "high"
+		"CLAUDE_CODE_EFFORT_LEVEL": "high",
+		"CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "45"
 	},
 
 	"permissions": {
@@ -23,7 +24,7 @@
 	"model": "opus",
 	"editorMode": "vim",
 	"tui": "fullscreen",
-	"autoCompactEnabled": false,
+	"autoCompactEnabled": true,
 	"disableRemoteControl": true,
 	"enableArtifact": false,
 	"disableClaudeAiConnectors": true,
