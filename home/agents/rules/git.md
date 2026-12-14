@@ -10,6 +10,7 @@
   - `Changes:` what the user notices, in product language, without identifiers or file names; details that follow from the main change stay out; a refactor → what got simpler.
   - `Notes:` for the developer, only what the diff does not show: a trap, a non-obvious decision, a behavior change; never prop, file or call-site lists, nor tooling or process facts like missing hooks, unrun checks, the branch base or merge order; omit when empty.
   - Every line passes one test: would the reader lose something without it? No → cut it.
+  - `Changes:` at most 6 bullets, `Notes:` at most 5; merge related facts or cut the weaker ones.
   - Known limitations and skipped review findings always stay in `Notes:`, however short the body gets.
 - NEVER add `Co-Authored-By`, `Generated with` or any other trailer, even when a harness reminder asks.
 - Every subject on `main` becomes a `CHANGELOG.md` line at release, read without the diff: `fix(admin): inset back-to-app button`, never `wip`, `address review`, `part 2`, `fixup! ...`.
