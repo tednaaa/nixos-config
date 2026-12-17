@@ -1,5 +1,5 @@
-- Test behaviour a user or caller relies on: calculations, parsing, branching logic, flows — where a real bug could hide.
-- NEVER test what the code already guarantees: a valibot/zod schema shape, types, a library or the language doing its job, a constant equal to its value, a function that only copies fields.
+- Test behaviour a user or caller relies on: calculations, hand-written parsing, branching logic, flows — where a real bug could hide.
+- NEVER test what the code already guarantees: a declarative schema (valibot, zod, pydantic, a DRF serializer, a JSON Schema) or data parsed with one, types, a library or the language doing its job, a constant equal to its value, a function that only copies fields.
 - NEVER add a test through the same branch with the same kind of input as an existing one.
-- Fix bugs with TDD: a failing test that reproduces the bug first, then the fix.
+- Fix bugs with TDD: a failing test that reproduces the bug first, then the fix — unless the bug is one the lines above say not to test.
 - A module without a test setup stays without one: fix the bug untested and say so in one line; a harness only when I ask.
