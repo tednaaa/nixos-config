@@ -8,6 +8,7 @@ Write the minimum that carries the meaning.
 - Heading, then content. No preamble, transitions or closing summary.
 - One idea per line. Cut adjectives that carry no fact.
 - Never describe what an image or code block already shows.
+- READMEs never restate what the code already shows: a value, a limit, a default.
 - Quote real artifacts verbatim — screen titles, labels, error text.
 - No bold: no `**Label.**` lead-ins, no emphasis. Structure comes from headings and lists.
 - A label with an explanation is a `Label` heading and a `- ` bullet, not `- Label — explanation`. Short unlabelled items stay a plain list.

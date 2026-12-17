@@ -17,7 +17,7 @@
 - Every subject on `main` becomes a `CHANGELOG.md` line at release, read without the diff: `fix(admin): inset back-to-app button`, never `wip`, `address review`, `part 2`, `fixup! ...`.
 - One user-visible change is one commit, two unrelated changes are two. Steps, review fixes and refactors serving the change fold into it without asking.
 - Docs go into the commit of the feature they describe, never a `docs:` commit on top. Dependency bumps of one area are one commit.
-- Fix a bug in the commit that introduced it. Unpushed → fold it in now: `--amend` for `HEAD`, otherwise `git commit --fixup <sha>` + `git rebase --autosquash <base>`.
-- Pushed → `git commit --fixup <sha>` on top; autosquash only when I say, then say once that local diverged from the remote.
+- Fix a bug in the commit that introduced it: `git commit --fixup <sha>` on top, `HEAD` included, never `--amend`.
+- Autosquash only when I say; after it rewrites pushed commits, say once that local diverged from the remote.
 - The limit is the last release tag: at or below it, a fix is a new commit, and touching it needs asking.
 - Releases are mine: never bump a version, edit `CHANGELOG.md`, make a `release:` commit, tag, pack, publish, or plan release steps.
