@@ -57,6 +57,7 @@ Written for everyone who reads the tracker, product managers first: plain words,
 - 2–3 criteria a product manager or QA checks without reading code: what a user sees, can or cannot do
 - a list of findings gets one plain criterion per finding
 - a technical term only when no plain one exists and the check depends on it, such as `HttpOnly`
+- in a technical or refactoring issue, a criterion names the mechanism it changes, glossed in plain words
 
 ### Notes
 
@@ -96,9 +97,11 @@ Every image in an issue or comment is 300px wide.
 ## Fields
 
 - labels, priority included — the project has a label set → pick from it yourself
+- a priority word in the request, such as "serious" or "critical", sets the matching priority value
 - the area — repo, frontend, backend — goes into the project's existing tag or label; never create a new one
 - a related issue → a tracker link (depends on, relates to), not only a mention in Notes
-- assignee, milestone — only when the user gives them
+- assignee — a specific person whenever the user names one or the conversation makes it clear; otherwise ask before creating
+- milestone — only when the user gives it
 - a field the tracker requires and the user did not give → ask
 
 ## Reply
