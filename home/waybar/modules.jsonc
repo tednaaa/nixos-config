@@ -6,7 +6,15 @@
 
 	"group/right": {
 		"orientation": "inherit",
-		"modules": ["pulseaudio", "pulseaudio#microphone", "bluetooth", "custom/notification", "clock"],
+		"modules": ["custom/pwdrill", "pulseaudio", "pulseaudio#microphone", "bluetooth", "custom/notification", "clock"],
+	},
+
+	"custom/pwdrill": {
+		"exec": "pwdrill watch --format waybar",
+		"return-type": "json",
+		"hide-empty-text": true,
+		"format": "🔑 {}",
+		"on-click": "footclient --no-wait --app-id=pwdrill pwdrill drill --wait",
 	},
 
 	// "hyprland/workspaces": {

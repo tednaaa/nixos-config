@@ -60,6 +60,7 @@
     xwayland-satellite
     fuzzel
     waybar
+    (callPackage ../packages/pwdrill.nix { })
 
     swaylock
     swaybg
