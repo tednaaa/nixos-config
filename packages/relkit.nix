@@ -11,16 +11,16 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "relkit";
-  version = "0.6.0";
+  version = "0.7.0";
 
   src = fetchFromGitHub {
     owner = "tednaaa";
     repo = "relkit";
     rev = "v${version}";
-    hash = "sha256-UMYFzp+LlWdXMy/HKXLMsiEDSmCCDAzdyPmINPDxDRs=";
+    hash = "sha256-tTeZNw5S18ErZQ1GN8YBaoktRa42EUdq0BhOiGJMWUQ=";
   };
 
-  cargoHash = "sha256-aagNqhq9bGwcZ6YmIOZGsnvw5GUplCvY8QeIvdZBvo8=";
+  cargoHash = "sha256-tXTdRch5SZlqyV7RM2f7S24NkiR7gedeHC1RrA3k4Dk=";
 
   nativeBuildInputs = [
     makeWrapper
