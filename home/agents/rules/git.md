@@ -20,10 +20,9 @@
 
 ## Changing an earlier commit
 
-- Same-kind change, previous commit not pushed → `git commit --amend`, subject and body rewritten to cover both.
-- Same-kind change, previous commit pushed → `git commit --fixup <sha>`, then propose the autosquash.
-- Bug fix → `git commit --fixup <sha>` on the commit that introduced it, `HEAD` included; never `--amend`.
-- Autosquash only when I say; after it rewrites pushed commits, say once that local diverged from the remote.
+- Every change to an earlier commit is a `git commit --fixup <sha>` on the commit it belongs to, `HEAD` included; `--fixup=amend:<sha>` when the message changes too, `--fixup=reword:<sha>` when only the message does; never `--amend`.
+- Target not pushed → autosquash right away: `GIT_SEQUENCE_EDITOR=: git rebase -i --autosquash <sha>~1` (`--root` for the first commit).
+- Target pushed → leave the fixup for me to review; autosquash only when I say, then say once that local diverged from the remote.
 - At or below the last release tag → a new commit, never a fixup; touching it needs asking.
 
 ## Subject
