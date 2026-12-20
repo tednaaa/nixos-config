@@ -9,16 +9,16 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "pwdrill";
-  version = "0.1.0";
+  version = "0.1.1";
 
   src = fetchFromGitHub {
     owner = "tednaaa";
     repo = "pwdrill";
     rev = "v${version}";
-    hash = "sha256-loQvzg2G09uIbS3aHVPSYBpnQFMpVLv4YF2RClTB14c=";
+    hash = "sha256-gFIEXoAbXvNQTdwg3lgCa1hlQgYt20TAqRYPzdnWuBQ=";
   };
 
-  cargoHash = "sha256-t+fhhJVYRUiRJw/GvZx8eQIAsP1Mk8R0LFBjp9WskfE=";
+  cargoHash = "sha256-jC3FGPjg28K5Nt+c/cgQt6vv0P9h7yBWubep7w9N/SU=";
 
   nativeBuildInputs = [ installShellFiles ];
 
