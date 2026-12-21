@@ -86,6 +86,7 @@ Written for everyone who reads the tracker, product managers first: plain words,
 - the description never lists the children: the tracker shows them
 - the epic keeps what spans the children: principles, deferred work, approach options
 - a fact a child needs to get done stays in that child
+- a new issue joins its epic directly, never as a subtask of another child: no sub-epics
 
 ## Images
 
