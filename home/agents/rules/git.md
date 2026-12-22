@@ -28,6 +28,7 @@
 ## Subject
 
 - Conventional commits, 30–40 characters.
+- Scope is the service or area that changed, never the tool that changed it: `feat(billing): ...`, not `feat(ansible): ...`.
 - Becomes a `CHANGELOG.md` line read without the diff: `fix(admin): inset back-to-app button`, never `wip`, `address review`, `part 2`, `fixup! ...`.
 - Repo history names commits after tickets (`ABC-123 Add CSV export to reports`) → ticket ID plus its title verbatim. Never guess an ID; ask.
 
