@@ -1,3 +1,3 @@
 [
-  # (import ./claude-code.nix)
+  (import ./claude-code.nix)
 ]
