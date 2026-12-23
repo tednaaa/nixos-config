@@ -14,6 +14,7 @@
 ## Code and commits
 
 - Code, identifiers and tests stay English; user-facing copy and mocks use the product's language.
+- `NOTE:` and `TODO:` comments follow the language of the repo's commit history: Russian subjects there → Russian comments.
 - Commits stay English, except:
   - titled after a non-English ticket → the body follows the subject's language
   - no ticket → the language of the repo's history: Russian subjects there → a Russian subject and body

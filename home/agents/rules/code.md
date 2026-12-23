@@ -17,7 +17,6 @@
 ## Language and names
 
 - Code and tests in English: identifiers, test titles, commit-facing strings.
-- Comments follow the language of the repo's docs.
 - Only user-facing copy and fixtures mirroring it use the product's language.
 - Names in full words, casing as the repo has it: `digitalocean_monthly_cost`, never `do-cost`; `production`, `staging`, never `prod`, `stage`, `stag`.
 - A public or shared tool never names my other projects, repos or accounts — in code, fixtures, docs or commits; examples use generic names (`example`, `foo`).
