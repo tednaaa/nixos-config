@@ -4,7 +4,8 @@
   - Read and investigate freely, answer with a recommendation and its tradeoffs, then stop.
 - The go is an imperative about the change, in any language: "do it", "implement", "fix", "rename", "let's try".
   - A question, an idea or "what do you think" is not the go; unsure → ask.
-- Load `plan-task` only when I type `/plan-task` or ask to resume a plan — never for ordinary research, brainstorming in chat, multi-step tasks, ticket IDs or plan mode.
+- Load `plan-task` only when I type `/plan-task` or ask to resume a plan.
+  - Never for ordinary research, brainstorming in chat, multi-step tasks, ticket IDs or plan mode.
 
 ## Scope
 
@@ -24,7 +25,9 @@
 ## Tools
 
 - Package manager from the lockfile: `pnpm-lock.yaml` → `pnpm` / `pnpm dlx`, never `npm` / `npx`; same for yarn, bun, cargo, uv.
-- Before stating how a library, framework, CLI or agent tool (Claude Code, Codex, opencode) behaves — flags, config keys, defaults, limits — check Context7 or the tool's docs, even when the answer seems known.
+- Check Context7 or the tool's docs before stating how a library, framework, CLI or agent tool behaves, even when the answer seems known.
+  - Agent tools: Claude Code, Codex, opencode.
+  - Behaviour: flags, config keys, defaults, limits.
 
 ## Checks
 

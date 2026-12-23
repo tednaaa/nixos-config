@@ -14,4 +14,4 @@
 
 - Fix with TDD: a failing test that reproduces the bug first, then the fix.
   - The bug sits in what "Never test" lists → no test.
-- A module without a test setup stays without one: fix the bug untested and say so in one line; a harness only when I ask.
+- A module without a test setup stays without one: fix the bug untested and say so in one line; add a setup only when I ask.
